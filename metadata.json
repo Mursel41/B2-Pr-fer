@@ -1,0 +1,5 @@
+{
+  "name": "German CEFR Text Analyzer",
+  "description": "An expert system to analyze German texts based on CEFR criteria, providing a detailed breakdown of vocabulary, syntax, coherence, and readability.",
+  "requestFramePermissions": []
+}
